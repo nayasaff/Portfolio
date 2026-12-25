@@ -10,7 +10,7 @@ const SKILLS = [
 
 export default function Skills() {
   return (
-    <section id="skills" className="px-4 py-16 md:py-24">
+    <div id="skills" className="px-4 py-8 md:py-12">
       <style>{`
         @keyframes skills-scroll {
           to { transform: translateX(-100%); }
@@ -23,7 +23,7 @@ export default function Skills() {
         }
       `}</style>
 
-      <h2 className="mb-8 text-center text-3xl font-bold tracking-tighter md:text-5xl">
+      <h2 className="mb-5 text-center text-3xl font-bold tracking-tighter md:text-5xl">
         Skills
       </h2>
 
@@ -48,6 +48,6 @@ export default function Skills() {
           </ul>
         ))}
       </div>
-    </section>
+    </div>
   );
 }

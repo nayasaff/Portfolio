@@ -1,5 +1,5 @@
 @import "tailwindcss";
-
+@import url("https://fonts.googleapis.com/css2?family=Syne:wght@700&display=swap");
 @theme {
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif,
     "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
@@ -27,11 +27,15 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 64px;
+  scroll-snap-type: y proximity;
 }
 
 body {
   margin: 0;
-  background: var(--paper);
+  background:
+    radial-gradient(circle at 85% 12%, rgba(153, 102, 255, 0.12), transparent 28rem),
+    radial-gradient(circle at 15% 78%, rgba(217, 255, 67, 0.10), transparent 24rem),
+    var(--paper);
   color: var(--ink);
   font-family: "Inter", sans-serif;
   -webkit-font-smoothing: antialiased;
@@ -226,6 +230,14 @@ body {
 .contact-section h2 { margin: 0 0 38px; font-size: clamp(58px, 8vw, 112px); line-height: .84; letter-spacing: -.075em; }
 .contact-link { font-size: 14px; }
 
+.github-icon-bg {
+  background: transparent;
+}
+
+:root[data-theme="dark"] .github-icon-bg {
+  background: #ffffff;
+}
+
 @media (max-width: 900px) {
   .hero-section { height: auto; min-height: 700px; padding: 110px 6vw 50px; }
   .hero-section::after { width: 58vw; height: 58vw; right: -10vw; }
@@ -347,4 +359,20 @@ section[data-theme="dark"] {
 .about-section {
   background: #171719;
   color: #f5f3eb;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 64px;
+  scroll-snap-type: y proximity;
+}
+
+main > section,
+main > div {
+  scroll-snap-align: start;
+  scroll-snap-stop: normal;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-snap-type: none; }
 }

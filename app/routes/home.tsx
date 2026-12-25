@@ -1,11 +1,12 @@
 import type { Route } from "./+types/home";
-import About from "../components/about";
-import Contact from "../components/contact";
-import Hero from "../components/hero";
-import Projects from "../components/projects";
+import About from "../components/About";
+import Contact from "../components/Contact";
+import Hero from "../components/Hero";
+import Projects from "../components/Projects";
 import Skills from "~/components/skills";
-import Experience from "~/components/experience";
-import Certifications from "~/components/certifications";
+import Experience from "~/components/Experience";
+import Certifications from "~/components/Certifications";
+import Reveal from "~/components/Reveal";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -16,16 +17,14 @@ export function meta({}: Route.MetaArgs) {
 
 export default function Home() {
   return (
-    <main className="overflow-hidden">
-      <Hero />
-      <About />
-      <Experience/>
-      <Projects />
-      <Certifications/>
-      <Skills/>
-      
-      <Contact />
-    
-    </main>
+<main className="overflow-x-clip">
+  <Hero />
+  <About />
+  <Reveal><Experience /></Reveal>
+  <Reveal><Projects /></Reveal>
+  <Reveal><Certifications /></Reveal>
+  <Reveal><Skills /></Reveal>
+  <Reveal><Contact /></Reveal>
+</main>
   );
 }
