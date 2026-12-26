@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 135" width="48" height="27" role="img" aria-label="AWS">
+  
+  <path d="M54 128c-26 0-47-21-47-47 0-22 15-40 36-45C52 17 72 5 96 5c29 0 54 21 59 49 4-1 8-2 13-2 25 0 45 20 45 45s-20 45-45 45H54z" fill="#FFFFFF" stroke="#FF9900" stroke-width="7" stroke-linejoin="round" transform="scale(1.06) translate(-4 -2)" />
+  
+  <text x="120" y="76" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, sans-serif" font-size="46" font-weight="600" letter-spacing="-1.5" fill="#232F3E">aws</text>
+  
+  <path d="M72 88c28 19 66 20 93 2" fill="none" stroke="#FF9900" stroke-width="5.5" stroke-linecap="round" />
+  <path d="M156 85l12 4-4 13" fill="none" stroke="#FF9900" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

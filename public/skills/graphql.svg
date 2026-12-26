@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="24" height="24" role="img" aria-label="GraphQL">
+  <g fill="none" stroke="#E10098" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="128,28 214,78 214,178 128,228 42,178 42,78" />
+    <line x1="128" y1="28" x2="214" y2="178" />
+    <line x1="128" y1="28" x2="42" y2="178" />
+    <line x1="42" y1="178" x2="214" y2="178" />
+  </g>
+  <g fill="#E10098">
+    <circle cx="128" cy="28" r="22" />
+    <circle cx="214" cy="78" r="22" />
+    <circle cx="214" cy="178" r="22" />
+    <circle cx="128" cy="228" r="22" />
+    <circle cx="42" cy="178" r="22" />
+    <circle cx="42" cy="78" r="22" />
+  </g>
+</svg>

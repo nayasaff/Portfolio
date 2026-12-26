@@ -48,13 +48,13 @@ export default function About() {
                     building web applications from the interface to the database. 
                     <br/>
                     <br/>
-                    My work involves multi-tenant SaaS platforms, promocode management systems, and wellbeing tools, as well as other web applications. I have a strong understanding of both front-end and back-end technologies, and I enjoy creating seamless user experiences while ensuring the underlying architecture is robust and scalable.
+                    My work involves multi-tenant SaaS platforms, promocode management systems, and wellbeing tools, as well as other web applications. I have a strong understanding of both front-end and back-end technologies, and I enjoy creating user experiences while ensuring the architecture is robust and scalable.
                 
 					<br />
 					<br />
 					I work mainly with React, TypeScript and Tailwind CSS on the front end,
 					and{" "}
-					Node.js, Django with SQL on the back end ans AWS for cloud deployment.
+					Node.js, Django with SQL on the back end and AWS for cloud deployment.
 			
 		
 				</p>
