@@ -234,8 +234,8 @@ body {
   background: transparent;
 }
 
-:root[data-theme="dark"] .github-icon-bg {
-  background: #ffffff;
+:root[data-theme="dark"] .github-logo {
+  filter: invert(1);
 }
 
 @media (max-width: 900px) {

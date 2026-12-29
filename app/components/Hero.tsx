@@ -130,7 +130,7 @@ export default function Hero() {
               <img
                 src="/github.svg"
                 alt="GitHub"
-                className="h-6 w-6 object-contain transition-transform group-hover:-translate-y-0.5 sm:h-7 sm:w-7"
+                className="github-logo h-6 w-6 object-contain transition-transform group-hover:-translate-y-0.5 sm:h-7 sm:w-7"
               />
             </div>
             <span className="text-base font-semibold">GitHub</span>

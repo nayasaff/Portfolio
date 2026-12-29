@@ -4,7 +4,7 @@ const EXPERIENCE = [
 	{
 		role: "Fullstack Developer",
 		company: "N3xora",
-		period: "2026 – Present",
+		period: "2025 – Present",
 		logo: "/Nexora.png",
 		descriptions: [    
   "Working across the full stack on multi-tenant SaaS applications for B2B and B2C, from interface to services.",
@@ -31,6 +31,8 @@ const EXPERIENCE = [
       'Implemented Websockets for real-time communication for support chat group module.',
 		],
 	},
+
+	
 ];
 
 export default function Experience() {

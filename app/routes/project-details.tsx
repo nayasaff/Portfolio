@@ -30,7 +30,7 @@ export default function ProjectDetails({ params }: Route.ComponentProps) {
 
   return (
     <main className="min-h-screen px-4 pb-20 pt-28">
-      <div className="mx-auto max-w-5xl">
+      <div className="mx-auto max-w-7xl">
         {/* <Link
           to="/#projects"
           className="mb-8 inline-flex items-center gap-2 text-sm font-medium underline underline-offset-4"
@@ -47,19 +47,22 @@ export default function ProjectDetails({ params }: Route.ComponentProps) {
           </h1>
         </header>
 
-        <div className="grid gap-8 md:grid-cols-[1.4fr_0.6fr]">
-          <section className="grid gap-4">
+        <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_19rem]">
+          <section className="grid content-start gap-4">
             {project.images.map((image, index) => (
               <figure
                 key={image}
                 className="overflow-hidden rounded-2xl border border-[var(--ink)]/10 bg-[var(--surface)]"
               >
-                <img
-                  src={image}
-                  alt={`${project.title} screenshot ${index + 1}`}
-                  loading={index === 0 ? "eager" : "lazy"}
-                  className="aspect-video w-full object-cover"
-                />
+                <a href={image} className="block cursor-zoom-in">
+                  <img
+                    src={image}
+                    alt={`${project.title} screenshot ${index + 1}`}
+                    loading={index === 0 ? "eager" : "lazy"}
+                    className="block h-auto w-full"
+                  />
+                  <span className="block px-4 py-2 text-sm underline underline-offset-4">View full resolution</span>
+                </a>
               </figure>
             ))}
           </section>

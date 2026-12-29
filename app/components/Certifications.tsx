@@ -1,10 +1,10 @@
-const CERTIFICATIONS = [1, 2, 3].map((n) => ({
-  title: `Certification ${n}`,
-  issuer: "Issuing Organization",
+const CERTIFICATIONS = [{
+  title: `AWS Certified Developer - Associate`,
+  issuer: "Amazon Web Services",
   year: "2026",
-  image: `/certifications/cert-${n}.jpg`,
-  url: "#",
-}));
+  image: `/certifications/aws.png`,
+  url: "https://www.credly.com/badges/99101f59-aa1d-4f19-87e8-212cfd6e623b",
+}];
 
 export default function Certifications() {
   return (
@@ -14,7 +14,7 @@ export default function Certifications() {
           Certifications
         </h2>
 
-        <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="flex alig-cen-center flex-wrap justify-center gap-6">
           {CERTIFICATIONS.map((cert) => (
             <li
               key={cert.title}
@@ -24,7 +24,7 @@ export default function Certifications() {
                 src={cert.image}
                 alt={`${cert.title} certificate`}
                 loading="lazy"
-                className="aspect-[4/3] w-full bg-[var(--ink)]/5 object-contain"
+                className="aspect-[4/3] w-full bg-[var(--ink)]/5 object-contain bg-gray-100"
               />
               <div className="p-4">
                 <h3 className="font-semibold">{cert.title}</h3>

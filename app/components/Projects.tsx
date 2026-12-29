@@ -1,7 +1,31 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router";
 
-export const PROJECTS = [{
+export const PROJECTS = [
+  
+  {
+  slug: 'dashboard-app',
+  title: 'Dashboard App',
+  description:
+    "A dashboard application for managing and visualizing data and measuring vendor performance and kpis.",
+  role: "Data Analyst and Fullstack Developer",
+  year: "2026",
+  features: [
+    "Graphs and charts for data visualization",
+    "Data cleaning and transformation and caching",
+    "Vendor performance metrics",
+  ],
+  images: [
+    '/projects/dashboard-1.png',
+    '/projects/dashboard-2.png',
+    '/projects/dashboard-3.png',
+    '/projects/dashboard-4.png',
+  ],
+  tags: ["React", "Pandas", "Numpy", "MongoDB", 'Cache'],
+  demoUrl: "#",
+  codeUrl: "https://github.com/nayasaff/dashboard-react",
+},
+  {
   slug: 'wellbeing-tool',
   title: 'Wellbeing Tool',
   description:
@@ -16,11 +40,14 @@ export const PROJECTS = [{
   images: [
     '/projects/wellbeing-1.png',
     '/projects/wellbeing-2.png',
+    '/projects/wellbeing-3.png',
   ],
   tags: ["React", "Django", "Tailwind"],
   demoUrl: "#",
-  codeUrl: "#",
-}];
+  codeUrl: "https://github.com/nayasaff/wellbeing-tool-ui",
+},
+
+];
 
 function ProjectSlideshow({ images, title }: { images: string[]; title: string }) {
   const [activeImage, setActiveImage] = useState(0);
