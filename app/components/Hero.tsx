@@ -1,4 +1,4 @@
-import { Check, Copy, FileDown,  MessageCircle, User } from "lucide-react";
+import { Check, Copy, FileDown, User } from "lucide-react";
 import { useState } from "react";
 import { ArrowUpRight } from "lucide-react";
 
@@ -162,7 +162,11 @@ export default function Hero() {
               aria-label="Send an email"
             >
               <div className="mb-2 flex h-10 w-10 items-center justify-center rounded-full transition-colors">
-                <MessageCircle className="h-6 w-6 text-[var(--muted)] transition-colors group-hover:-translate-y-0.5 group-hover:text-[var(--ink)] sm:h-7 sm:w-7" aria-hidden="true" />
+                <img
+                  src="/email.svg"
+                  alt=""
+                  className="h-6 w-6 object-contain transition-transform group-hover:-translate-y-0.5 sm:h-7 sm:w-7"
+                />
               </div>
               <span className="text-base font-semibold">Email</span>
               <span className="text-xs text-[var(--muted)] sm:text-sm">Message Me</span>
